@@ -1,6 +1,7 @@
 # MoHW-hudfix-asi
 
 **荣誉勋章：战士（Medal of Honor: Warfighter）HUD 缩放修复 · ASI 插件**
+由deepseek完成。
 
 游戏UI 在 1080p 以上会停止缩放：游戏从 1920×1080 开始把 UI 切成 `NoScale`，4
 但是这个插件并不能修复过场CG字幕过小的问题
